@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price estimator | The Cake Station</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container py-5">
+
+<h1>Custom cake price estimator</h1>
+<p class="lead">Choose your options and the total updates right away. This is an estimate; we confirm the final price when we talk.</p>
+<div class="row g-5 mt-1">
+  <form id="est" class="col-lg-6" onsubmit="return false">
+    <label class="form-label fw-bold" for="size">Size</label><select id="size" class="form-select mb-3"></select>
+    <label class="form-label fw-bold" for="layers">Layers</label><select id="layers" class="form-select mb-3"></select>
+    <label class="form-label fw-bold" for="flavor">Flavor</label><select id="flavor" class="form-select mb-3"></select>
+    <label class="form-label fw-bold" for="design">Design</label><select id="design" class="form-select mb-3"></select>
+  </form>
+  <aside class="col-lg-6"><div class="result" aria-live="polite">
+    <div class="cake" id="cake" aria-hidden="true"></div>
+    <p class="mb-0 text-secondary">Estimated total</p>
+    <p class="total" id="total">PHP 0</p>
+    <ul id="breakdown" class="list-unstyled text-start"></ul>
+    <a class="btn btn-berry" id="sendEst" href="contact.html">Send this estimate to the bakery</a>
+  </div></aside>
+</div>
+
+</main>
+<div id="foot"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
