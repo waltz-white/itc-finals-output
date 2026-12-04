@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Menu | The Cake Station</title>
+<title>Menu | Pistachio &amp; Pearl Bakery</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -19,7 +19,184 @@
   <div class="col-6 col-md-4"><select id="sort" class="form-select" aria-label="Sort"><option value="name-asc">Name A to Z</option><option value="name-desc">Name Z to A</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></div>
 </div>
 <p id="count" class="text-secondary" aria-live="polite"></p>
-<div class="row g-4" id="menuGrid"></div>
+<div class="row g-4" id="menuGrid">
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Chocolate ganache cake" data-cat="Cakes" data-price="1200">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cakes-1.jpg">Image here: cakes-1.jpg<br><small>Chocolate ganache cake</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Chocolate ganache cake</h2>
+        <p class="mb-1 small text-secondary">Cakes</p>
+        <p class="mb-1">Rich dark chocolate with a glossy ganache.</p>
+        <p class="price mb-0">PHP 1,200</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Ube macapuno cake" data-cat="Cakes" data-price="1400">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cakes-2.jpg">Image here: cakes-2.jpg<br><small>Ube macapuno cake</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Ube macapuno cake</h2>
+        <p class="mb-1 small text-secondary">Cakes</p>
+        <p class="mb-1">Purple yam sponge with sweet coconut strings.</p>
+        <p class="price mb-0">PHP 1,400</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Red velvet cake" data-cat="Cakes" data-price="1300">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cakes-3.jpg">Image here: cakes-3.jpg<br><small>Red velvet cake</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Red velvet cake</h2>
+        <p class="mb-1 small text-secondary">Cakes</p>
+        <p class="mb-1">Cocoa-tinted sponge with cream cheese frosting.</p>
+        <p class="price mb-0">PHP 1,300</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Mango cream cake" data-cat="Cakes" data-price="1500">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cakes-4.jpg">Image here: cakes-4.jpg<br><small>Mango cream cake</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Mango cream cake</h2>
+        <p class="mb-1 small text-secondary">Cakes</p>
+        <p class="mb-1">Light sponge layered with fresh mango.</p>
+        <p class="price mb-0">PHP 1,500</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Pandesal (dozen)" data-cat="Bread" data-price="90">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="bread-1.jpg">Image here: bread-1.jpg<br><small>Pandesal (dozen)</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Pandesal (dozen)</h2>
+        <p class="mb-1 small text-secondary">Bread</p>
+        <p class="mb-1">Soft, warm and baked every morning.</p>
+        <p class="price mb-0">PHP 90</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Sourdough loaf" data-cat="Bread" data-price="280">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="bread-2.jpg">Image here: bread-2.jpg<br><small>Sourdough loaf</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Sourdough loaf</h2>
+        <p class="mb-1 small text-secondary">Bread</p>
+        <p class="mb-1">Slow-fermented with a crisp crust.</p>
+        <p class="price mb-0">PHP 280</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Ensaymada" data-cat="Bread" data-price="65">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="bread-3.jpg">Image here: bread-3.jpg<br><small>Ensaymada</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Ensaymada</h2>
+        <p class="mb-1 small text-secondary">Bread</p>
+        <p class="mb-1">Buttery brioche topped with sugar and cheese.</p>
+        <p class="price mb-0">PHP 65</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Cheese bread" data-cat="Bread" data-price="55">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="bread-4.jpg">Image here: bread-4.jpg<br><small>Cheese bread</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Cheese bread</h2>
+        <p class="mb-1 small text-secondary">Bread</p>
+        <p class="mb-1">Soft rolls filled with melted cheese.</p>
+        <p class="price mb-0">PHP 55</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Chocolate chip cookies (6)" data-cat="Cookies" data-price="240">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cookies-1.jpg">Image here: cookies-1.jpg<br><small>Chocolate chip cookies (6)</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Chocolate chip cookies (6)</h2>
+        <p class="mb-1 small text-secondary">Cookies</p>
+        <p class="mb-1">Crisp edges, chewy centers.</p>
+        <p class="price mb-0">PHP 240</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Oatmeal raisin cookies (6)" data-cat="Cookies" data-price="220">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cookies-2.jpg">Image here: cookies-2.jpg<br><small>Oatmeal raisin cookies (6)</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Oatmeal raisin cookies (6)</h2>
+        <p class="mb-1 small text-secondary">Cookies</p>
+        <p class="mb-1">Hearty oats with plump raisins.</p>
+        <p class="price mb-0">PHP 220</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Butter cookies (12)" data-cat="Cookies" data-price="260">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cookies-3.jpg">Image here: cookies-3.jpg<br><small>Butter cookies (12)</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Butter cookies (12)</h2>
+        <p class="mb-1 small text-secondary">Cookies</p>
+        <p class="mb-1">Classic, crumbly and gift-ready.</p>
+        <p class="price mb-0">PHP 260</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Matcha cookies (6)" data-cat="Cookies" data-price="260">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="cookies-4.jpg">Image here: cookies-4.jpg<br><small>Matcha cookies (6)</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Matcha cookies (6)</h2>
+        <p class="mb-1 small text-secondary">Cookies</p>
+        <p class="mb-1">Green tea with white chocolate.</p>
+        <p class="price mb-0">PHP 260</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Croissant" data-cat="Pastries" data-price="120">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="pastries-1.jpg">Image here: pastries-1.jpg<br><small>Croissant</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Croissant</h2>
+        <p class="mb-1 small text-secondary">Pastries</p>
+        <p class="mb-1">Flaky layers of laminated butter dough.</p>
+        <p class="price mb-0">PHP 120</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Egg tart" data-cat="Pastries" data-price="75">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="pastries-2.jpg">Image here: pastries-2.jpg<br><small>Egg tart</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Egg tart</h2>
+        <p class="mb-1 small text-secondary">Pastries</p>
+        <p class="mb-1">Silky custard in a crisp shell.</p>
+        <p class="price mb-0">PHP 75</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Cinnamon roll" data-cat="Pastries" data-price="110">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="pastries-3.jpg">Image here: pastries-3.jpg<br><small>Cinnamon roll</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Cinnamon roll</h2>
+        <p class="mb-1 small text-secondary">Pastries</p>
+        <p class="mb-1">Swirled with cinnamon and glazed.</p>
+        <p class="price mb-0">PHP 110</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3 menu-item" data-name="Fruit danish" data-cat="Pastries" data-price="130">
+    <div class="card h-100 p-2">
+      <div class="ph" data-img="pastries-4.jpg">Image here: pastries-4.jpg<br><small>Fruit danish</small></div>
+      <div class="p-2">
+        <h2 class="h5 mb-1">Fruit danish</h2>
+        <p class="mb-1 small text-secondary">Pastries</p>
+        <p class="mb-1">Seasonal fruit on a custard base.</p>
+        <p class="price mb-0">PHP 130</p>
+      </div>
+    </div>
+  </div>
+</div>
 
 </main>
 <div id="foot"></div>
