@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | The Cake Station</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container py-5">
+
+<div class="row g-5">
+  <div class="col-lg-6">
+    <h1>Order or ask a question</h1>
+    <p class="lead">Custom cakes need at least 3 days notice.</p>
+    <div class="d-flex flex-wrap gap-2 my-3">
+      <a class="btn btn-berry" href="tel:+6309260872675">Call 0926 087 2675</a>
+      <a class="btn btn-outline-dark" href="sms:+639260872675">Text us</a>
+      <a class="btn btn-outline-dark" href="mailto:cakestation@gmail.com">Email us</a>
+    </div>
+    <p class="text-secondary">142A Durian St. Pamplona Tres Manuela 4B Las Pinas City.</p>
+  </div>
+  <form id="msg" class="col-lg-6 needs-validation" novalidate>
+    <label class="form-label fw-bold" for="cName">Enter your name.</label>
+    <input id="cName" class="form-control mb-3" required>
+    <label class="form-label fw-bold" for="cMsg">Enter your message.</label>
+    <textarea id="cMsg" class="form-control mb-1" rows="5" required placeholder="Tell us the date, occasion and any ideas."></textarea>
+    <div class="invalid-feedback">Enter your name and a message.</div>
+    <button class="btn btn-berry mt-3" type="submit">Send message</button>
+  </form>
+</div>
+
+</main>
+<div id="foot"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
