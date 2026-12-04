@@ -1,4 +1,3 @@
-/* ===== Shared navigation and footer (same on every page) ===== */
 var links = [['index.html', 'Home'], ['menu.html', 'Menu'], ['estimator.html', 'Price estimator'], ['occasions.html', 'Occasions'],
              ['care.html', 'Cake care'], ['about.html', 'About'], ['contact.html', 'Contact']];
 var here = location.pathname.split('/').pop() || 'index.html';
@@ -20,18 +19,21 @@ document.getElementById('foot').innerHTML =
    A placeholder with data-img="name.jpg" looks for images/name.jpg.
    Save your photo in the "images" folder with that name and it replaces the placeholder. */
 function loadImages(root) {
-  root.querySelectorAll('.ph[data-img]').forEach(function (box) {
+  root.querySelectorAll('.ph[src]').forEach(function (box) {
     var img = new Image();
     img.alt = '';
-    img.onload = function () { box.textContent = ''; box.classList.add('has-img'); box.appendChild(img); };
-    img.src = 'images/' + box.dataset.img;
+    img.onload = function () {
+      box.textContent = '';
+      box.classList.add('has-img');
+      box.appendChild(img);
+    };
+    img.src = box.getAttribute('src');
   });
 }
 
 function peso(n) { return 'PHP ' + Math.round(n).toLocaleString('en-PH'); }
 function $(id) { return document.getElementById(id); }
 
-/* ===== Menu: search, filter and sort (edit the items and prices here) ===== */
 if ($('menuGrid')) {
   var items = [
     ['Chocolate ganache cake', 'Cakes', 1200, 'Rich dark chocolate with a glossy ganache.', 'cakes-1.jpg'],
@@ -73,7 +75,6 @@ if ($('menuGrid')) {
   renderMenu();
 }
 
-/* ===== Cake price estimator (edit the prices here) ===== */
 if ($('est')) {
   var options = {
     size:   [['6 inch (serves 8)', 900, 120], ['8 inch (serves 12)', 1400, 160], ['10 inch (serves 20)', 2000, 200], ['12 inch (serves 30)', 2800, 240]],
@@ -99,7 +100,6 @@ if ($('est')) {
       html += '<div class="tier" style="width:' + (size[2] - i * 18) + 'px;background:' + flavor[2] + '"></div>';
     }
     $('cake').innerHTML = html;
-    // saved so the contact page can pre-fill the message
     try {
       sessionStorage.setItem('estimate', 'Hi! I would like a ' + size[0] + ' cake, ' + layers[0] + ', ' + flavor[0] +
         ' flavor, ' + design[0] + '. Estimated total: ' + peso(total) + '. Date needed: ');
@@ -109,7 +109,6 @@ if ($('est')) {
   estimate();
 }
 
-/* ===== Contact form: validates, then opens the visitor's email app ===== */
 if ($('msg')) {
   try { $('cMsg').value = sessionStorage.getItem('estimate') || ''; } catch (e) {}
   $('msg').addEventListener('submit', function (e) {
