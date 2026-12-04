@@ -4,7 +4,7 @@ var here = location.pathname.split('/').pop() || 'index.html';
 
 document.getElementById('nav').innerHTML =
   '<nav class="navbar navbar-expand-lg site-nav sticky-top"><div class="container">' +
-  '<a class="navbar-brand" href="index.html">Pistachio &amp; Pearl</a>' +
+  '<a class="navbar-brand" href="index.html">The Cake Station</a>' +
   '<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>' +
   '<div class="collapse navbar-collapse" id="navMenu"><ul class="navbar-nav ms-auto">' +
   links.map(function (l) {
@@ -12,8 +12,8 @@ document.getElementById('nav').innerHTML =
   }).join('') + '</ul></div></div></nav>';
 
 document.getElementById('foot').innerHTML =
-  '<footer><p class="mb-1">© Pistachio &amp; Pearl Bakery. Replace with your bakery name.</p>' +
-  '<p class="mb-0"><a href="tel:+630000000000">0900 000 0000</a> · <a href="mailto:hello@yourbakery.com">hello@yourbakery.com</a></p></footer>';
+  '<footer><p class="mb-1">© The Cake Station.</p>' +
+  '<p class="mb-0"><a href="tel:+639260872675">0926 087 2675</a> · <a href="mailto:thecakestation@gmail.com">thecakestation@gmail.com</a></p></footer>';
 
 
 function loadImages(root) {
